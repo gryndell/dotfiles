@@ -6,6 +6,7 @@
 ;; |_|_| |_|_|\__(_)___|_|
 
 ;;; init.el --- Minimal modern completion setup -*- lexical-binding: t; -*-
+(add-to-list 'warning-suppress-types '(files missing-lexbind-cookie))
 
 ;; 0. Stop startup message
 (setq inhibit-startup-message t)
