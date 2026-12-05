@@ -8,7 +8,10 @@
 ;;; init.el --- Minimal modern completion setup -*- lexical-binding: t; -*-
 (add-to-list 'warning-suppress-types '(files missing-lexbind-cookie))
 
-;; 0. Stop startup message
+;; 0. Set Frame size and inhibit startup message
+;; Set width to 120 columns and height to 40 lines for all new GUI frames
+(add-to-list 'default-frame-alist '(width . 168))
+(add-to-list 'default-frame-alist '(height . 32))
 (setq inhibit-startup-message t)
 
 ;; 1. Package archives & built-in use-package
