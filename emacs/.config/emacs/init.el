@@ -10,8 +10,8 @@
 
 ;; 0. Set Frame size and inhibit startup message
 ;; Set width to 120 columns and height to 40 lines for all new GUI frames
-(add-to-list 'default-frame-alist '(width . 168))
-(add-to-list 'default-frame-alist '(height . 32))
+(setq initial-frame-alist '((width . 128) (height . 32)))
+(setq default-frame-alist '((width . 80) (height . 24)))
 (setq inhibit-startup-message t)
 
 ;; 1. Package archives & built-in use-package
